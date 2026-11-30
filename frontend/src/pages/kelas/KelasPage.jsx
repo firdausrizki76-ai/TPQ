@@ -3,7 +3,7 @@ import { Search, Edit, X, Save, Download, Users, BookOpen, User, Loader2, Plus, 
 import { kelasAPI, guruAPI, shiftAPI, materiAPI, pengaturanAPI } from '../../services/api';
 import '../dashboard/Dashboard.css';
 const DAYS = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
-const ZONES = { 'Asia/Jakarta': 'WIB', 'Asia/Jakarta': 'WITA', 'Asia/Jayapura': 'WIT' };
+const ZONES = { 'Asia/Jakarta': 'WIB', 'Asia/Makassar': 'WITA', 'Asia/Jayapura': 'WIT' };
 
 const KelasPage = () => {
   const [kelasList, setKelasList] = useState([]);

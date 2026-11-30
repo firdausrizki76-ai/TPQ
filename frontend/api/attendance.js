@@ -1,4 +1,4 @@
-export const TIME_ZONES = { 'Asia/Jakarta': 7, 'Asia/Jakarta': 8, 'Asia/Jayapura': 9 };
+export const TIME_ZONES = { 'Asia/Jakarta': 7, 'Asia/Makassar': 8, 'Asia/Jayapura': 9 };
 
 export function localDate(now = new Date(), zone = 'Asia/Jakarta') {
   return new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
